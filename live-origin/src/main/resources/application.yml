@@ -1,0 +1,17 @@
+server:
+  port: 18090
+  tomcat:
+    max-threads: 64
+    connection-timeout: 20s
+
+spring:
+  application:
+    name: volc-live-origin
+  mvc:
+    async:
+      request-timeout: 120000
+
+logging:
+  level:
+    root: INFO
+    com.example.volcengine.live: INFO

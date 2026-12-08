@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+
+    <parent>
+        <groupId>org.springframework.boot</groupId>
+        <artifactId>spring-boot-starter-parent</artifactId>
+        <version>3.3.5</version>
+        <relativePath/>
+    </parent>
+
+    <groupId>com.example.volcengine</groupId>
+    <artifactId>volc-live-low-latency-java-demo</artifactId>
+    <version>1.0.0</version>
+    <packaging>pom</packaging>
+
+    <name>volc-live-low-latency-java-demo</name>
+    <description>火山引擎 Live 视频直播实战：Java 实测 HLS 与 HTTP-FLV 端到端延迟</description>
+
+    <modules>
+        <module>live-origin</module>
+        <module>player</module>
+        <module>cloud</module>
+    </modules>
+
+    <properties>
+        <java.version>17</java.version>
+        <volcengine-sdk.version>1.0.293</volcengine-sdk.version>
+    </properties>
+</project>
